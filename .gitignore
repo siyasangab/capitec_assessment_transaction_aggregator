@@ -1,0 +1,45 @@
+# Build outputs
+bin/
+obj/
+out/
+publish/
+
+# .NET
+*.user
+*.suo
+.vs/
+*.dbmdl
+*.jfm
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Rider / JetBrains
+.idea/
+*.DotSettings.user
+
+# VS Code
+.vscode/
+
+# Test results
+TestResults/
+coverage/
+*.trx
+*.coveragexml
+
+# Docker volumes / local data
+postgres_data/
+
+# Environment / secrets
+.env
+*.env.local
+appsettings.*.local.json
+secrets.json
+
+# macOS
+.DS_Store

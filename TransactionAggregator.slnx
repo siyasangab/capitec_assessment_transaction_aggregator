@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TransactionAggregator.API/TransactionAggregator.API.csproj" />
+    <Project Path="src/TransactionAggregator.Application/TransactionAggregator.Application.csproj" />
+    <Project Path="src/TransactionAggregator.Domain/TransactionAggregator.Domain.csproj" />
+    <Project Path="src/TransactionAggregator.Infrastructure/TransactionAggregator.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/TransactionAggregator.IntegrationTests/TransactionAggregator.IntegrationTests.csproj" />
+    <Project Path="tests/TransactionAggregator.UnitTests/TransactionAggregator.UnitTests.csproj" />
+  </Folder>
+</Solution>

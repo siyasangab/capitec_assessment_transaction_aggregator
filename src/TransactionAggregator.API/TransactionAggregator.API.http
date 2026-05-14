@@ -1,0 +1,6 @@
+@TransactionAggregator.API_HostAddress = http://localhost:5002
+
+GET {{TransactionAggregator.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
